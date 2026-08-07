@@ -1,4 +1,5 @@
 # Stock Portfolio Optimization
+<img width="50%" height="50%" src="plots/StockPrices.png">
 
 ## Introduction
 This project attempts to find a mathematical solution on how to set a stock portfolio of $m$ stocks that optimizes the returns and minimizes the risk. By assuming that the change in stock prices can be modelled
@@ -89,7 +90,7 @@ The final result, we get the stock portfolio weights for different risk aversion
 When we plot the distributions for the probability for total rewards, we see for a higher risk aversion we get a smaller variance in total rewards (slimmer bell curve), and the probability for a higher total reward is much lower than when we have a lower risk aversion. In the case of a low risk aversion, we have a larger potential for bigger returns, however the curve is flatter meaning that the variance is greater, and the probability of getting a low total return is greater too. 
 
 
-<img width="50%" height="50%" src="Plots/RewardDistributionForDifferentGammas.png">
+<img width="50%" height="50%" src="plots/RewardDistributionForDifferentGammas.png">
 
 
 The <a href="ProjectReport.pdf">project report</a> provides a more in depth analysis of the results.  
