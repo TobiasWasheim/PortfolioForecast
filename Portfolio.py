@@ -1,12 +1,5 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Thu May 11 10:32:03 2023
-
-@author: Frej
-"""
-
 # Packages used in the code
-import pandas_datareader as pdr
+import FinanceDataReader as fdr
 import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
@@ -87,9 +80,9 @@ def get_price(stocks, step_size, start_date, end_date):
 
     # Gathers list of dataframes from Korean stock market API
     stock_dataframes = [
-        pdr.DataReader(
+        fdr.DataReader(
             stock,
-            'naver',
+            data_source='None',
             start=start_date,
             end=end_date)['Open'] for stock in stocks]
 
@@ -321,7 +314,7 @@ def maximize_portfolio(u_matrix, gamma, covariance_matrix):
                         'fun': lambda W: 1.0 - np.sum(W)})
 
     optimal_portfolio = minimize(func_to_maximize,
-                                 starting_guess,
+                                 starting_guess.flatten(),
                                  args=(u_matrix,
                                        gamma,
                                        covariance_matrix),
