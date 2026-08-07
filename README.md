@@ -93,7 +93,7 @@ When we plot the distributions for the probability for total rewards, we see for
 <img width="50%" height="50%" src="plots/RewardDistributionForDifferentGammas.png">
 
 
-The [project](ProjectReport.pdf) report provides a more in depth analysis of the results.  
+The project report provides a more in depth analysis of the results.  
 
 ## Shortcommings of the Mathematical Model
 The main shortcomming of modelling the stock returns as a Gaussian distribution is that it does not include any mechanisms for human behavior or explanations of *why* the stock prices change. When comparing the model to empirical data, it is observed that the overall shape of change in stock prices is similar to a 
