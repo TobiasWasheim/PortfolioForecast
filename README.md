@@ -11,32 +11,32 @@ To maximize the returns and minimize the risk, we have used `scipy.optimize`'s [
 
 ## Mathematical Theory of the Project
 
-The weight of $m$ stocks is represented by the column vector $w \in \R^m$ and that prices of the stock 
-over a period of time is $p \in \R^{(n+1) \times m}$. We have n+1 time-steps. $p_{j,i}$ represents the price of the $i$'th stock at time step $j$.
+The weight of $m$ stocks is represented by the column vector $w \in \mathbb{R}^m$ and that prices of the stock 
+over a period of time is $p \in \mathbb{R}^{(n+1) \times m}$. We have n+1 time-steps. $p_{j,i}$ represents the price of the $i$'th stock at time step $j$.
 
 
-The fractional reward of stock is represented as the matrix $r \in \R^{n \times m}$. At time step $j$, the fractional reward of the $i$'th stock is calculated as 
+The fractional reward of stock is represented as the matrix $r \in \mathbb{R}^{n \times m}$. At time step $j$, the fractional reward of the $i$'th stock is calculated as 
 $$
 r_{i,j} = \frac{p_{j+1,i}-p_{j,i}}{p_{j,i}}.
 $$
 
 Assuming that the fractional reward of a stock can be modelled as a Gaussian distribution, the means $\mu$ for each indivdual stock is calculated as 
-$$
+```math
 \mu_i = \frac{1}{n} \sum_j^n r_{i,j}.
-$$
+```
 The covariance matrix is calculated as
-$$
+```math
 \Sigma = \frac{1}{n}_1^{n} ((r_j - \mu)(r_j - \mu)^T).
-$$
+```
 To compute the return, we multiply the weights of the stocks with average returns. The risk is computed as the variance. 
-$$
+```math
 \mu_w = w^T \mu, \\
 \sigma_w^2 = w^T \Sigma w.
-$$
+```
 Finally, to maximize the returns and minimize the variance, we can construct an equation that we want to maximize. Additionally, we also include a risk aversion parameter $\gamma > 0$.
-$$
+```math
 w^T \mu - \gamma w^T \Sigma w
-$$
+```
 that has the constraint $\sum_i^m w_i = 1$. 
 
 ## Code Example
