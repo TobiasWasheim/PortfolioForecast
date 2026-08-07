@@ -1,5 +1,5 @@
 # Stock Portfolio Optimization
-<img width="50%" height="50%" src="plots/StockPrices.png">
+<img src="plots/StockPrices.png">
 
 ## Introduction
 This project attempts to find a mathematical solution on how to set a stock portfolio of $m$ stocks that optimizes the returns and minimizes the risk. By assuming that the change in stock prices can be modelled
