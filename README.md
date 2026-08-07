@@ -16,9 +16,9 @@ over a period of time is $p \in \mathbb{R}^{(n+1) \times m}$. We have n+1 time-s
 
 
 The fractional reward of stock is represented as the matrix $r \in \mathbb{R}^{n \times m}$. At time step $j$, the fractional reward of the $i$'th stock is calculated as 
-$$
+```math
 r_{i,j} = \frac{p_{j+1,i}-p_{j,i}}{p_{j,i}}.
-$$
+```
 
 Assuming that the fractional reward of a stock can be modelled as a Gaussian distribution, the means $\mu$ for each indivdual stock is calculated as 
 ```math
