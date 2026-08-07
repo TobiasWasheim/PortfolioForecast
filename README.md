@@ -96,5 +96,7 @@ When we plot the distributions for the probability for total rewards, we see for
 The project report provides a more in depth analysis of the results.  
 
 ## Shortcomings of the Mathematical Model
-The main shortcoming of modelling the stock returns as a Gaussian distribution is that it does not include any mechanisms for human behavior or explanations of *why* the stock prices change. When comparing the model to empirical data, it is observed that the overall shape of change in stock prices is similar to a 
-Gaussian distributed. However, the tails of the empirical data is fatter than those of the Gaussian distribution. These tails are extreme events and has large impacts on the stock returns. These extreme events happen more often than what is predicted by the model.
+The main shortcoming of modelling the stock returns as a Gaussian distribution is that it does not include any mechanisms for human behavior or explanations of *why* the stock prices change. 
+
+
+When comparing the model to empirical data, it is observed that the overall shape of change in stock prices is similar to a Gaussian distribution. However, the tails of the distribution from the empirical data is fatter than those of the Gaussian distribution. These tails are extreme events and have a large impact on the stock prices. These extreme events happen more often than what is predicted by the model.
